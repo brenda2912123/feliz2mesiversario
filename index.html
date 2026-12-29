@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Para Janer ♥ | Brenda y Janer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Outfit:wght@300;400;600&family=Playfair+Display:ital,wght@0,500;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-glow"></div>
+
+  <!-- 1. PANTALLA INICIAL: CORAZÓN QUE SE LLENA -->
+  <section id="heart-screen" class="fullscreen-screen active">
+    <div class="heart-wrapper">
+      <button id="heart-btn" class="heart-btn" aria-label="Toca el corazón">
+        <svg viewBox="0 0 100 90" class="heart-svg">
+          <defs>
+            <clipPath id="heart-clip">
+              <path d="M50,86 C50,86 8,58 8,28 C8,12 20,4 32,4 C40,4 46,9 50,16 C54,9 60,4 68,4 C80,4 92,12 92,28 C92,58 50,86 50,86 Z" />
+            </clipPath>
+          </defs>
+          <rect id="heart-fill" x="0" y="90" width="100" height="90" fill="#ff2a6d" clip-path="url(#heart-clip)" />
+          <path d="M50,86 C50,86 8,58 8,28 C8,12 20,4 32,4 C40,4 46,9 50,16 C54,9 60,4 68,4 C80,4 92,12 92,28 C92,58 50,86 50,86 Z"
+                fill="none" stroke="#ff2a6d" stroke-width="2.8" />
+        </svg>
+      </button>
+      <p class="heart-hint">Cada toque abre un pedacito del recuerdo.</p>
+      <p id="heart-progress" class="pixel-mini">0%</p>
+    </div>
+  </section>
+
+  <!-- 2. PANTALLA DE REVELACIÓN -->
+  <section id="reveal-screen" class="fullscreen-screen">
+    <div class="reveal-content">
+      <p class="pixel-mini">★ LOGRO DESBLOQUEADO ★</p>
+      <h1 class="reveal-title">Has abierto tu regalo <span class="pulse">❤️</span></h1>
+      <p class="reveal-sub">Un recuerdo creado especialmente para ti.</p>
+    </div>
+  </section>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main id="main-content" class="hidden">
+
+    <!-- 3. PORTADA CON FOTO -->
+    <section class="hero-cover">
+      <img src="assets/pixel-anillos.png" alt="" class="pixel-deco deco-anillos" />
+      <img src="assets/pixel-corazon.png" alt="" class="pixel-deco deco-corazon-hero" />
+      <img src="assets/portada.jpeg" alt="Brenda y Janer" class="hero-img" />
+      <div class="hero-overlay">
+        <p class="hero-label">PARA</p>
+        <h1 class="hero-name">Janer</h1>
+        <p class="hero-couple">Brenda y Janer</p>
+        <p class="hero-date">DE BRENDA · 31 DE OCTUBRE DE 2026</p>
+      </div>
+    </section>
+
+    <div class="container">
+
+      <!-- 4. NUESTRA CANCIÓN (DISCO + TARJETA ESTILO SPOTIFY) -->
+      <section class="section-block song-section">
+        <p class="section-kicker">NUESTRA CANCIÓN</p>
+
+        <div class="disc-player">
+          <div id="disc-art" class="disc-art">
+            <img src="assets/pixel-disco.png" alt="Portada de la canción" class="disc-pixel-img" />
+            <button id="play-song-btn" class="disc-btn" aria-label="Reproducir o pausar">▶</button>
+          </div>
+          <audio id="bg-audio" preload="metadata" loop>
+            <source src="assets/cancion.mpeg" type="video/mp4" />
+            <source src="assets/cancion.mpeg" type="audio/mpeg" />
+          </audio>
+        </div>
+
+        <h2 class="section-heading">Nuestra canción</h2>
+        <p class="spotify-tag">SPOTIFY</p>
+
+        <div class="spotify-card">
+          <img src="assets/portadamusica.png" alt="Portada de Te Amo y Te Amo" class="spotify-thumb" />
+
+          <div class="spotify-info">
+            <p class="spotify-title">Te Amo y Te Amo</p>
+            <p class="spotify-artist">
+              <span class="spotify-badge">Muestra</span>
+              Felipe Peláez, Zabaleta
+            </p>
+            <button type="button" class="spotify-save-link" id="spotify-save-btn">
+              <span class="plus-circle">+</span> Guardar en Spotify
+            </button>
+          </div>
+
+          <div class="spotify-right">
+            <span class="spotify-logo" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="#fff">
+                <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.503 17.306a.748.748 0 0 1-1.03.248c-2.82-1.724-6.37-2.113-10.553-1.157a.75.75 0 0 1-.334-1.462c4.576-1.046 8.502-.596 11.67 1.34a.75.75 0 0 1 .247 1.031zm1.469-3.268a.937.937 0 0 1-1.288.308c-3.228-1.984-8.15-2.559-11.969-1.4a.938.938 0 0 1-.545-1.795c4.364-1.324 9.786-.682 13.494 1.599a.938.938 0 0 1 .308 1.288zm.126-3.404c-3.87-2.299-10.256-2.51-13.95-1.389a1.124 1.124 0 1 1-.654-2.152c4.242-1.287 11.294-1.039 15.75 1.606a1.125 1.125 0 0 1-1.146 1.935z"/>
+              </svg>
+            </span>
+
+            <div class="spotify-bottom-actions">
+              <span class="spotify-dots" aria-hidden="true">•••</span>
+              <button id="spotify-play-sync" class="spotify-play-circle" aria-label="Reproducir o pausar">▶</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. GALERÍA CARRUSEL -->
+      <section class="section-block">
+        <img src="assets/pixel-tulipan.png" alt="" class="pixel-deco deco-tulipan" />
+        <img src="assets/pixel-diamante.png" alt="" class="pixel-deco deco-diamante" />
+        <p class="section-kicker">GALERÍA</p>
+        <h2 class="section-heading">Momentos que no se borran</h2>
+
+        <div class="carousel">
+          <div class="carousel-track" id="carousel-track">
+            <div class="carousel-slide">
+              <img src="assets/foto1.jpeg" alt="Momento 1" />
+              <span class="slide-counter">1/6</span>
+            </div>
+            <div class="carousel-slide">
+              <img src="assets/foto2.jpeg" alt="Momento 2" />
+              <span class="slide-counter">2/6</span>
+            </div>
+            <div class="carousel-slide">
+              <img src="assets/foto3.jpeg" alt="Momento 3" />
+              <span class="slide-counter">3/6</span>
+            </div>
+            <div class="carousel-slide">
+              <img src="assets/foto4.jpeg" alt="Momento 4" />
+              <span class="slide-counter">4/6</span>
+            </div>
+            <div class="carousel-slide">
+              <img src="assets/foto5.jpeg" alt="Momento 5" />
+              <span class="slide-counter">5/6</span>
+            </div>
+            <div class="carousel-slide">
+              <img src="assets/foto6.jpeg" alt="Momento 6" />
+              <span class="slide-counter">6/6</span>
+            </div>
+          </div>
+
+          <div class="carousel-controls">
+            <button id="prev-slide" class="carousel-arrow" aria-label="Anterior">‹</button>
+            <div id="carousel-dots" class="carousel-dots"></div>
+            <button id="next-slide" class="carousel-arrow" aria-label="Siguiente">›</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. CARTA -->
+      <section class="section-block card-dark letter-section">
+        <img src="assets/pixel-bocadillo.png" alt="" class="pixel-deco deco-bocadillo" />
+        <img src="assets/pixel-rosa.png" alt="" class="pixel-deco deco-rosa" />
+        <p class="section-kicker">📜 CARTA</p>
+        <div class="letter-body">
+          <p>Amorcito mío, feliz fin de año y felices 2 meses de noviazgo. Aún estamos empezando nuestra relación todavía, pero te sigo amando y te seguiré amando con la misma intensidad que desde el día que todo comenzó, como cuando me enamoré de ti, cuando te buscaba a ti entre los demás y trataba de estar a tu lado para que me prestaras la atención que yo quería que sintieras hacia mí, amor.</p>
+          <p>Y ahora que somos noviecitos no me arrepiento de nada; siento que nuestra relación es y sigue siendo muy linda. Planeo estar contigo por el resto de mi vida, superando todas las adversidades que se nos presenten en el camino a futuro.</p>
+          <p>Gracias por ser mi novio y estar otro mes más a mi lado. Espero que este próximo año que se viene sea próspero para ambos, lleno de amor, de cosas lindas y que sigamos amándonos así como ya sabemos hacerlo, y que todo lo que pase, sea bueno o malo, estaremos juntos apoyándonos el uno al otro de la mano.</p>
+          <p class="letter-sign">Feliz mesiversario, te amo infinitamente.</p>
+          <p class="letter-name">Brenda ♥</p>
+        </div>
+      </section>
+
+      <!-- 7. CONTADOR Y LÍNEA DEL TIEMPO -->
+      <section class="section-block">
+        <img src="assets/pixel-pico.png" alt="" class="pixel-deco deco-pico" />
+        <img src="assets/pixel-espada.png" alt="" class="pixel-deco deco-espada" />
+        <p class="section-kicker">RECUERDOS</p>
+        <h2 class="section-heading">Nuestra línea del tiempo</h2>
+
+        <div class="counter-box card-dark">
+          <div id="days-counter" class="days-number">61</div>
+          <p class="days-label">DÍAS JUNTOS</p>
+          <p id="start-date-text" class="days-since">desde el 31 de octubre de 2026</p>
+          <p class="days-place">📍 Todo empezó en LA U</p>
+        </div>
+
+        <div class="timeline-list">
+          <div class="timeline-card card-dark">
+            <img src="assets/recuerdo1.jpeg" alt="Recuerdo 1" class="timeline-img" />
+            <div>
+              <p class="timeline-date">12 DE SEPTIEMBRE DE 2026</p>
+              <h3 class="timeline-title">Nuestro momento gamer.</h3>
+              <p class="timeline-desc">El día en que murió mi gato Janer; le puse Janer porque me gustabas.</p>
+            </div>
+          </div>
+
+          <div class="timeline-card card-dark">
+            <img src="assets/recuerdo2.jpeg" alt="Recuerdo 2" class="timeline-img" />
+            <div>
+              <p class="timeline-date">5 DE OCTUBRE DE 2026</p>
+              <h3 class="timeline-title">Agarrados de manos.</h3>
+              <p class="timeline-desc">Recién nos estábamos acostumbrando a agarrarnos de las manos.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. MENSAJE DE VOZ -->
+      <section class="section-block card-dark voice-section">
+        <div class="voice-header">
+          <span class="voice-icon">🎙</span>
+          <div>
+            <p class="voice-kicker">MENSAJE DE VOZ</p>
+            <p class="voice-from">De Brenda</p>
+          </div>
+        </div>
+
+        <div class="voice-wave" id="voice-wave">
+          <span></span><span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span><span></span>
+        </div>
+
+        <div class="voice-controls">
+          <button id="voice-btn" class="voice-play-btn" aria-label="Reproducir nota de voz">▶</button>
+          <span id="voice-time" class="voice-time">0:00</span>
+        </div>
+        <audio id="voice-audio">
+          <source src="assets/nota-voz.mp4" type="audio/mp4" />
+          <source src="assets/nota-voz.mp4" type="video/mp4" />
+        </audio>
+      </section>
+
+      <!-- 8B. FOTO DE CIERRE -->
+      <section class="closing-photo">
+        <img src="assets/cierre.jpeg" alt="Brenda y Janer" class="closing-img" />
+        <div class="closing-overlay">
+          <p class="closing-heart">♥</p>
+          <h2 class="closing-names">Brenda y Janer</h2>
+          <p class="closing-sub">Te amo, hoy y siempre ♥</p>
+        </div>
+      </section>
+
+      <!-- 9. UNA ÚLTIMA SORPRESA -->
+      <section id="surprise-intro" class="section-block card-dark surprise-card">
+        <img src="assets/pixel-totem.png" alt="" class="pixel-deco deco-totem" />
+        <p class="surprise-heart">♥</p>
+        <h2 class="section-heading">UNA ÚLTIMA SORPRESA</h2>
+        <p class="surprise-text">Pensabas que el regalo había terminado...<br /><em>Pero todavía tengo algo preparado para ti.</em></p>
+        <button id="start-quiz-btn" class="primary-btn">Abrir sorpresa</button>
+      </section>
+
+      <!-- 10. QUIZ DE 4 PREGUNTAS -->
+      <section id="quiz-section" class="section-block card-dark hidden">
+        <p class="quiz-intro">Para descubrir mi última sorpresa tendrás que responder unas preguntas sobre nosotros.</p>
+        <div id="quiz-dots" class="quiz-dots"></div>
+        <p id="quiz-step" class="pixel-mini">PREGUNTA 1 DE 4</p>
+        <h3 id="quiz-question" class="quiz-question"></h3>
+        <div id="quiz-options" class="quiz-options"></div>
+      </section>
+
+      <!-- 11. VALE ESPECIAL / CUPÓN -->
+      <section id="coupon-section" class="section-block hidden">
+        <div class="coupon-card">
+          <p class="coupon-scissors">✂</p>
+          <p class="coupon-label">CUPÓN ESPECIAL</p>
+          <h3 class="coupon-title">♥ Vale por un día haciendo todo lo que me digas.</h3>
+          <p class="coupon-from">— BRENDA</p>
+        </div>
+        <button id="back-to-gift-btn" class="secondary-btn">Volver al regalo</button>
+      </section>
+
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
